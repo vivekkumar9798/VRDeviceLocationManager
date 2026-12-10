@@ -54,7 +54,7 @@ publishing {
     publications {
         register<MavenPublication>("release") {
             groupId = "com.github.vivekkumar9798"
-            artifactId = "VRDeviceLocationManager-compose"
+            artifactId = "VRDeviceLocationManager-compose".let { if (System.getenv("GITHUB_PACKAGES") == "true") it.lowercase() else it }
             version = System.getenv("VERSION") ?: "1.0.0"
             afterEvaluate {
                 from(components["release"])

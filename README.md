@@ -191,7 +191,9 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.vivekkumar9798:VRDeviceLocationManager:1.0.0")
+    implementation("com.github.vivekkumar9798:vrdevicelocationmanager:1.0.0")
+    implementation("com.github.vivekkumar9798:vrdevicelocationmanager-tracking:1.0.0")
+    implementation("com.github.vivekkumar9798:vrdevicelocationmanager-compose:1.0.0")
 }
 ```
 
