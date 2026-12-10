@@ -174,6 +174,29 @@ dependencies {
 | `VRDeviceLocationManager-tracking` | Background tracking service, trips and GPX, server sync, geofencing (includes core) |
 | `VRDeviceLocationManager-compose` | Compose helpers (includes core) |
 
+<details>
+<summary><b>Or use GitHub Packages</b></summary>
+
+The same artifacts are also published to [GitHub Packages](https://github.com/vivekkumar9798?tab=packages&repo_name=VRDeviceLocationManager). GitHub needs a personal access token with `read:packages` even for public packages, so JitPack is the easier choice.
+
+```kotlin
+repositories {
+    maven {
+        url = uri("https://maven.pkg.github.com/vivekkumar9798/VRDeviceLocationManager")
+        credentials {
+            username = providers.gradleProperty("gpr.user").get()
+            password = providers.gradleProperty("gpr.key").get()
+        }
+    }
+}
+
+dependencies {
+    implementation("com.github.vivekkumar9798:VRDeviceLocationManager:1.0.0")
+}
+```
+
+</details>
+
 ## ⚡ Quick start
 
 ### Get the current location
