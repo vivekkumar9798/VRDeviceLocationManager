@@ -1,0 +1,13 @@
+<resources>
+    <string name="vrdl_rationale_title">Location permission needed</string>
+    <string name="vrdl_rationale_message">We use your location to find your current address. Please allow location access on the next screen.</string>
+    <string name="vrdl_rationale_positive">Continue</string>
+    <string name="vrdl_rationale_negative">Not now</string>
+    <string name="vrdl_settings_title">Location permission is off</string>
+    <string name="vrdl_settings_message">Location permission was denied. Open Settings, go to Permissions, then Location, and allow it.</string>
+    <string name="vrdl_settings_positive">Open settings</string>
+    <string name="vrdl_settings_negative">Cancel</string>
+    <string name="vrdl_enable_location_title">Turn on location</string>
+    <string name="vrdl_enable_location_message">Location is off on this device. Turn it on in Settings, then try again.</string>
+    <string name="vrdl_enable_location_positive">Open settings</string>
+</resources>

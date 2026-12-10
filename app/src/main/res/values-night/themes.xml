@@ -1,0 +1,18 @@
+<resources>
+    <style name="Base.Theme.VRDeviceLocationManager" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#A5B4FC</item>
+        <item name="colorOnPrimary">#1E1B4B</item>
+        <item name="colorPrimaryContainer">#3730A3</item>
+        <item name="colorOnPrimaryContainer">#E0E7FF</item>
+        <item name="colorSecondary">#5EEAD4</item>
+        <item name="colorSecondaryContainer">#134E4A</item>
+        <item name="colorOnSecondaryContainer">#CCFBF1</item>
+        <item name="colorTertiary">#FDBA74</item>
+        <item name="colorTertiaryContainer">#7C2D12</item>
+        <item name="colorOnTertiaryContainer">#FFEDD5</item>
+        <item name="android:colorBackground">#0F0F17</item>
+        <item name="colorSurface">#0F0F17</item>
+        <item name="colorSurfaceContainerLowest">#1A1A26</item>
+        <item name="colorOutlineVariant">#2E2E40</item>
+    </style>
+</resources>

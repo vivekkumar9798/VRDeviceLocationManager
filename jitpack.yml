@@ -1,0 +1,4 @@
+jdk:
+  - openjdk21
+install:
+  - ./gradlew :devicelocation:publishReleasePublicationToMavenLocal :devicelocation-tracking:publishReleasePublicationToMavenLocal :devicelocation-compose:publishReleasePublicationToMavenLocal

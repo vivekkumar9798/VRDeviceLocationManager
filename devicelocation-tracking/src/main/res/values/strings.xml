@@ -1,0 +1,8 @@
+<resources>
+    <string name="vrdl_tracking_channel">Location tracking</string>
+    <string name="vrdl_tracking_channel_description">Shows while your location is being tracked</string>
+    <string name="vrdl_tracking_title">Tracking your location</string>
+    <string name="vrdl_tracking_waiting">Waiting for the first location…</string>
+    <string name="vrdl_tracking_progress">%1$s travelled · %2$s</string>
+    <string name="vrdl_tracking_stop">Stop</string>
+</resources>

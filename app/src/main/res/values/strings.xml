@@ -1,0 +1,182 @@
+<resources>
+    <string name="app_name">VR Device Location</string>
+    <string name="header_title">VR Device Location</string>
+    <string name="toolbar_subtitle">Location, address and live tracking demo</string>
+
+    <string name="status_ready_title">Ready</string>
+    <string name="status_ready_message">Choose a way to get your location below.</string>
+    <string name="status_loading_title">Finding your location</string>
+    <string name="status_loading_message">Using %1$s. This can take a few seconds.</string>
+    <string name="status_found_title">Location found</string>
+    <string name="status_found_message">Updated at %1$s using %2$s.</string>
+    <string name="status_tracking_title">Live tracking is on</string>
+    <string name="status_tracking_waiting">Waiting for the first update…</string>
+    <string name="status_tracking_paused_title">Tracking paused</string>
+    <string name="status_tracking_paused_message">Location is off. Tracking continues when you turn it on.</string>
+    <string name="status_tracking_message">Update #%1$d, last at %2$s.</string>
+
+    <string name="error_permission_title">Permission denied</string>
+    <string name="error_permission_message">Allow location access to see where you are.</string>
+    <string name="error_permission_forever_message">Location permission is blocked. Turn it on from app settings.</string>
+    <string name="error_gps_title">Location is turned off</string>
+    <string name="error_gps_message">Turn on device location and try again.</string>
+    <string name="error_timeout_title">Took too long</string>
+    <string name="error_timeout_message">Could not get a location in time. Move to an open area and try again.</string>
+    <string name="error_mock_title">Fake GPS detected</string>
+    <string name="error_mock_message">Turn off the mock location app and try again.</string>
+    <string name="error_play_services_title">Google Play services missing</string>
+    <string name="error_play_services_message">Install or update Google Play services to use location.</string>
+    <string name="error_generic_title">Something went wrong</string>
+
+    <string name="action_try_again">Try again</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_open_maps">Open map</string>
+
+    <string name="section_coordinates">Coordinates</string>
+    <string name="section_address">Address</string>
+    <string name="section_get_location">Get location</string>
+    <string name="section_get_location_hint">Each button shows a different way to use the library.</string>
+
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="label_source">Source</string>
+    <string name="label_time">Time</string>
+    <string name="label_city">City</string>
+    <string name="label_state">State</string>
+    <string name="label_country">Country</string>
+    <string name="label_pincode">Pincode</string>
+
+    <string name="value_coordinate">%1$.6f</string>
+    <string name="value_accuracy">± %1$.0f m</string>
+    <string name="value_unknown">Not available</string>
+    <string name="address_unavailable">Address is not available for this location.</string>
+
+    <string name="chip_real_location">Real location</string>
+    <string name="chip_fake_location">Fake GPS</string>
+
+    <string name="source_gps">GPS</string>
+    <string name="source_network">Network</string>
+    <string name="source_coroutine">Coroutine</string>
+    <string name="source_tracking">Live tracking</string>
+
+    <string name="get_location_gps">Precise location (GPS)</string>
+    <string name="get_location_network">Approximate location (network)</string>
+    <string name="get_location_coroutine">Using coroutine</string>
+    <string name="live_tracking">Live tracking</string>
+    <string name="live_tracking_hint">Updates every 5 seconds when you move more than 5 meters.</string>
+
+    <string name="copied">Address copied</string>
+    <string name="no_maps_app">No maps app found</string>
+    <string name="status_cache_title">Last saved location</string>
+    <string name="status_cache_message">Saved at %1$s. Tap a button for a fresh location.</string>
+    <string name="error_precise_title">Precise location is off</string>
+    <string name="error_precise_message">Only approximate location was allowed. Allow precise location for exact results.</string>
+
+    <string name="chip_gps_on">GPS on</string>
+    <string name="chip_gps_off">GPS off</string>
+    <string name="permission_precise">Precise</string>
+    <string name="permission_approximate">Approximate</string>
+    <string name="permission_none">No permission</string>
+
+    <string name="label_speed">Speed</string>
+    <string name="label_direction">Direction</string>
+    <string name="label_altitude">Altitude</string>
+    <string name="label_permission">Permission</string>
+    <string name="label_distance">Travelled</string>
+    <string name="value_speed">%1$.1f km/h</string>
+    <string name="value_direction">%1$s (%2$.0f°)</string>
+    <string name="value_altitude">%1$.0f m</string>
+    <string name="source_cache">Saved</string>
+    <string name="tracking_distance">Update #%1$d, %2$s travelled.</string>
+    <string name="more_features">More features</string>
+    <string name="more_features_hint">Background tracking, trips, geofences, address search and Compose</string>
+    <string name="open_advanced">Advanced features</string>
+    <string name="open_compose">Jetpack Compose demo</string>
+
+    <string name="advanced_title">Advanced features</string>
+    <string name="advanced_subtitle">Everything else the library can do</string>
+    <string name="action_back">Back</string>
+
+    <string name="engine_title">Location engine</string>
+    <string name="engine_play">Using Google Play services</string>
+    <string name="engine_platform">Using Android LocationManager</string>
+    <string name="engine_force_platform">Use Android LocationManager</string>
+    <string name="engine_fetch">Get location with this engine</string>
+    <string name="engine_result">%1$s, %2$s (± %3$s)</string>
+
+    <string name="search_title">Address search</string>
+    <string name="search_hint">Search a place</string>
+    <string name="search_action">Search</string>
+    <string name="search_empty">No places found</string>
+    <string name="search_failed">Search is not available on this device</string>
+    <string name="search_searching">Searching…</string>
+    <string name="search_result_distance">%1$s away</string>
+
+    <string name="hindi_title">Address in Hindi</string>
+    <string name="hindi_hint">Same location, any language: the library takes a Locale</string>
+    <string name="hindi_action">Show address in Hindi</string>
+    <string name="hindi_loading">Finding the address…</string>
+    <string name="hindi_failed">Could not find an address</string>
+
+    <string name="background_title">Background tracking</string>
+    <string name="background_hint">Keeps tracking with a notification even when the app is closed</string>
+    <string name="background_adaptive">Battery saver (adaptive interval)</string>
+    <string name="background_sync">Send points to server (WorkManager)</string>
+    <string name="background_start">Start background tracking</string>
+    <string name="background_stop">Stop background tracking</string>
+    <string name="background_no_notification">Notifications are off, so you won\'t see the tracking notification. Stop it here.</string>
+    <string name="background_idle">Not running</string>
+    <string name="background_state">%1$s · %2$s · %3$s</string>
+    <string name="background_need_permission">Allow location first</string>
+    <string name="mode_normal">Normal</string>
+    <string name="mode_stationary">Stationary, saving battery</string>
+    <string name="mode_low_battery">Low battery, saving power</string>
+
+    <string name="trips_title">Trips and GPX</string>
+    <string name="trips_empty">No trips yet. Start background tracking to record one.</string>
+    <string name="trips_summary">%1$s · %2$s · avg %3$s km/h · %4$s</string>
+    <string name="trips_export">Export last trip as GPX</string>
+    <string name="trips_share">Share GPX</string>
+    <string name="sync_state">Server sync: %1$s waiting, %2$s sent</string>
+    <string name="sync_running">Server sync: sending…</string>
+    <string name="sync_now">Sync now</string>
+
+    <string name="geofence_title">Geofencing</string>
+    <string name="geofence_hint">Get an alert when you enter or leave a place</string>
+    <string name="geofence_background">Allow location all the time</string>
+    <string name="geofence_add">Add a 150 m fence here</string>
+    <string name="geofence_remove">Remove fences</string>
+    <string name="geofence_added">Fence added at %1$s, %2$s</string>
+    <string name="geofence_removed">All fences removed</string>
+    <string name="geofence_failed">Could not add the fence: %1$s</string>
+    <string name="geofence_event">%1$s: %2$s at %3$s</string>
+    <string name="geofence_need_background">Allow location all the time to use geofences</string>
+    <string name="geofence_no_location">Get a location first</string>
+    <string name="transition_enter">Entered</string>
+    <string name="transition_exit">Left</string>
+    <string name="transition_dwell">Staying in</string>
+
+    <string name="compose_title">Compose demo</string>
+    <string name="compose_subtitle">The same library with Jetpack Compose helpers</string>
+    <string name="compose_allow">Allow location</string>
+    <string name="compose_open_settings">Open settings</string>
+    <string name="compose_denied">Location permission was denied. Allow it to see where you are.</string>
+    <string name="compose_denied_forever">Location permission is blocked. Turn it on from app settings.</string>
+    <string name="compose_live">Live location</string>
+    <string name="compose_waiting">Waiting for a location…</string>
+    <string name="compose_gps">Location: %1$s</string>
+    <string name="compose_on">on</string>
+    <string name="compose_off">off</string>
+    <string name="compose_fetch">Get current location</string>
+
+    <plurals name="points_count">
+        <item quantity="one">%d point</item>
+        <item quantity="other">%d points</item>
+    </plurals>
+    <plurals name="trips_count">
+        <item quantity="one">%d saved trip</item>
+        <item quantity="other">%d saved trips</item>
+    </plurals>
+</resources>

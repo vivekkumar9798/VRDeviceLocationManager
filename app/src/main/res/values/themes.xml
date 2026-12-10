@@ -1,0 +1,45 @@
+<resources>
+    <style name="Base.Theme.VRDeviceLocationManager" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#4F46E5</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E0E7FF</item>
+        <item name="colorOnPrimaryContainer">#1E1B4B</item>
+        <item name="colorSecondary">#0D9488</item>
+        <item name="colorSecondaryContainer">#CCFBF1</item>
+        <item name="colorOnSecondaryContainer">#134E4A</item>
+        <item name="colorTertiary">#EA580C</item>
+        <item name="colorTertiaryContainer">#FFEDD5</item>
+        <item name="colorOnTertiaryContainer">#7C2D12</item>
+        <item name="android:colorBackground">#F4F4FB</item>
+        <item name="colorSurface">#F4F4FB</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFF</item>
+        <item name="colorOutlineVariant">#E4E4F0</item>
+    </style>
+
+    <style name="Theme.VRDeviceLocationManager" parent="Base.Theme.VRDeviceLocationManager" />
+
+    <style name="Widget.App.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLowest</item>
+    </style>
+
+    <style name="TextAppearance.App.SectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.App.HeaderChip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/white_20</item>
+        <item name="chipSurfaceColor">@android:color/transparent</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipIconTint">@android:color/white</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="chipIconSize">18dp</item>
+    </style>
+</resources>
